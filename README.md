@@ -30,33 +30,49 @@ I'm **FN1p** — I build desktop software, experiment with browser extensions an
 
 <table><tr><td align="center">
 
+<h3>📈 FRAMEGAUGE</h3>
+<b>Godot plugin · FPS and frame-time profiling</b>
+
+<br/><br/>
+
+Record playtests, inspect frame-time spikes and compare two captures side by side.
+
+<br/><br/>
+
+<a href="https://github.com/FN1p/FrameGauge"><img src="https://img.shields.io/badge/PROJECT-FrameGauge-101626?style=for-the-badge&logo=github&logoColor=white" alt="FrameGauge repository"/></a>
+<a href="https://store.godotengine.org/asset/pft-studio/framegauge/"><img src="https://img.shields.io/badge/GODOT-Asset%20Store-04b6b8?style=for-the-badge&logo=godotengine&logoColor=white" alt="Install FrameGauge"/></a>
+
+</td></tr></table>
+
+<table><tr><td align="center">
+
 <h3>⚡ VORTEXCHAT</h3>
-<b>Windows desktop chat · OBS overlay · Browser extension</b>
+<b>Windows Twitch chat · OBS overlay · Chromium extension</b>
 
 <br/><br/>
 
-A companion app for Twitch streams with a focus on chat, emotes and creator workflows.
+Read Twitch chat on desktop, put it on stream with OBS, and customize Twitch chat and the YouTube player in your browser.
 
 <br/><br/>
 
-<a href="https://github.com/FN1p/VortexChat"><img src="https://img.shields.io/badge/PROJECT-VortexChat-101626?style=for-the-badge&logo=github&logoColor=white" alt="VortexChat project"/></a>
+<a href="https://github.com/FN1p/VortexChat"><img src="https://img.shields.io/badge/PROJECT-VortexChat-101626?style=for-the-badge&logo=github&logoColor=white" alt="VortexChat repository"/></a>
 <a href="https://github.com/FN1p/VortexChat/releases"><img src="https://img.shields.io/badge/RELEASES-Download-04b6b8?style=for-the-badge&logo=github&logoColor=white" alt="VortexChat releases"/></a>
 
 </td></tr></table>
 
 <table><tr><td align="center">
 
-<h3>📦 WORKBOXig</h3>
+<h3>📦 WorkBOXig</h3>
 <b>Windows productivity workspace · Python · PyQt6</b>
 
 <br/><br/>
 
-A desktop workspace for schedules, notebooks, tasks, focus sessions and reminders — with dark, light and cyberpunk themes.
+Manage schedules, tasks, notes and focus sessions. Available as an installer or a portable app.
 
 <br/><br/>
 
 <a href="https://github.com/FN1p/WorkBOXig"><img src="https://img.shields.io/badge/PROJECT-WorkBOXig-101626?style=for-the-badge&logo=github&logoColor=white" alt="WorkBOXig repository"/></a>
-<a href="https://github.com/FN1p/WorkBOXig/blob/main/README.md"><img src="https://img.shields.io/badge/FEATURES-Explore-04b6b8?style=for-the-badge&logo=python&logoColor=white" alt="Explore WorkBOXig"/></a>
+<a href="https://github.com/FN1p/WorkBOXig/releases/latest"><img src="https://img.shields.io/badge/RELEASES-Download-04b6b8?style=for-the-badge&logo=github&logoColor=white" alt="Download WorkBOXig for Windows"/></a>
 
 </td></tr></table>
 
