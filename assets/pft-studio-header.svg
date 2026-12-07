@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="title">
+  <title id="title">PFT Studio / FN1p</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#293633" stroke-width="1"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#131a19"/><stop offset=".54" stop-color="#131a19"/><stop offset="1" stop-color="#131a19" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="262" rx="19"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="264" fill="#131a19"/>
+    <rect width="960" height="264" fill="url(#grid)"/>
+    <rect width="960" height="264" fill="url(#fade)"/>
+    <path d="M0 65H960M0 211H960" stroke="#33423d"/>
+    <path d="M48 33h12" stroke="#a9e3ba" stroke-width="3"/>
+    <text x="74" y="38" fill="#adc4b7" font-size="17" font-family="monospace" letter-spacing="3">FN1p / PROJECT INDEX</text>
+    <text x="47" y="157" fill="#ecf1eb" font-size="85" font-weight="700" font-family="Arial, sans-serif" letter-spacing="-4">PFT Studio</text>
+    <text x="50" y="240" fill="#abc3b5" font-size="17" font-family="monospace" letter-spacing="2">GODOT   /   WINDOWS   /   TWITCH</text>
+    <path d="M552 171h55l13-16 13 16h47l18-43 19 43h38l22-88 20 88h38l13-25 14 25h49" fill="none" stroke="#a9e3ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="777" cy="83" r="5" fill="#a9e3ba"/>
+    <path d="M875 33h11m7 0h19" stroke="#617c6e" stroke-width="2"/>
+    <text x="912" y="240" text-anchor="end" fill="#abc3b5" font-size="15" font-family="monospace" letter-spacing="2">01 / PFT</text>
+  </g>
+  <rect x="1" y="1" width="958" height="262" rx="19" fill="none" stroke="#394a43" stroke-width="2"/>
+</svg>
